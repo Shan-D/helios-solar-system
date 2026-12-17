@@ -2,7 +2,7 @@
 
 An interactive 3D Solar System explorer built in a **single HTML file** using Three.js, procedural Canvas textures, custom GLSL atmospheric shaders, and Web Audio synthesis.
 
-**[🚀 Launch Live Demo]([https://shan-d.github.io/helios-solar-system/](https://shan-d.github.io/helios-solar-system/solar-system.html])**
+**[🚀 Launch Live Demo]([https://shan-d.github.io/helios-solar-system/](https://shan-d.github.io/helios-solar-system/solar-system.html)**
 
 *(If you kept the filename as `solar-system.html`, use `https://shan-d.github.io/helios-solar-system/solar-system.html` instead.)*
 
